@@ -7,9 +7,9 @@ title: Home
   <img src="/assets/img/pfp.jpg" alt="Ege Çakar" class="profile-photo" width="150" height="150">
   <div class="profile-info">
     <h1>Ege Çakar</h1>
-    <p class="subtitle">Machine Learning · Physics · Statistics</p>
+    <p class="subtitle">Machine Learning · Statistics · Reasoning · Physics-Inspired ML</p>
     <p>
-      I'm a fourth-year (Senior) student at Harvard, pursuing a joint AB in Statistics and Physics alongside a concurrent SM in Computer Science. I'm interested in understanding the nature of intelligence and reasoning through different methods and lenses, with downstream applications of more intelligent systems to assist scientists and research.
+      I'm a fourth-year (Senior) student at Harvard, pursuing an A.B. in Statistics and a concurrent S.M. in Computer Science. I'm interested in understanding the nature of intelligence and reasoning through different methods and lenses, with downstream applications of more intelligent systems to assist scientists and research.
     </p>
     <ul class="contact-links">
       <li><a href="mailto:ecakar@college.harvard.edu">{% include icon.html name="envelope" %}Email</a></li>
@@ -72,6 +72,10 @@ title: Home
 ## News
 
 <ol class="timeline compact">
+  <li>
+    <div class="tl-date">November 2026</div>
+    <div class="tl-body"><a href="https://arxiv.org/abs/2611.33625" target="_blank">State Space Attention</a> is live on arXiv!</div>
+  </li>
   <li>
     <div class="tl-date">November 2026</div>
     <div class="tl-body"><a href="{% post_url 2026-11-19-looping-inside-the-experts %}">Blog post</a> over my side project in the Pehlevan Lab over Fall 2026 is up!</div>

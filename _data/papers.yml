@@ -7,16 +7,18 @@
   title: "State Space Attention: Learning Context-Dependent Memory Retention"
   badges: [Preprint]
   authors: Ege Çakar, Cengiz Pehlevan
-  venue: Preprint, 2026
-  note: arXiv link coming soon
+  venue: arXiv preprint arXiv:2611.33625, 2026
+  url: https://arxiv.org/abs/2611.33625
   short: "State Space Attention"
   themes: [memory]
   bibtex: |
     @misc{cakar2026ssa,
-      title  = {State Space Attention: Learning Context-Dependent Memory Retention},
-      author = {{\c{C}}akar, Ege and Pehlevan, Cengiz},
-      year   = {2026},
-      note   = {Preprint}
+      title         = {State Space Attention: Learning Context-Dependent Memory Retention},
+      author        = {{\c{C}}akar, Ege and Pehlevan, Cengiz},
+      year          = {2026},
+      eprint        = {2611.33625},
+      archivePrefix = {arXiv},
+      primaryClass  = {cs.LG}
     }
 
 - id: boule-or-baguette

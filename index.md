@@ -73,6 +73,10 @@ title: Home
 
 <ol class="timeline compact">
   <li>
+    <div class="tl-date">December 2026</div>
+    <div class="tl-body">I'll be TF'ing the inaugural offering of <strong>COMPSCI 2850 (Deep Learning)</strong> at Harvard this spring, taught by Yilun Du and Sham Kakade. If you're interested in deep learning, I highly encourage you to take it!</div>
+  </li>
+  <li>
     <div class="tl-date">November 2026</div>
     <div class="tl-body"><a href="https://arxiv.org/abs/2611.33625" target="_blank">State Space Attention</a> is live on arXiv!</div>
   </li>

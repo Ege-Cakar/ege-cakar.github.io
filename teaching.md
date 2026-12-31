@@ -6,6 +6,14 @@ permalink: /teaching/
 
 <ol class="timeline">
   <li class="current">
+    <div class="tl-date">Spring 2027</div>
+    <div class="tl-body">
+      <h3 class="tl-title">COMPSCI 2850: Deep Learning</h3>
+      <p class="tl-meta">Teaching Fellow · Yilun Du and Sham Kakade</p>
+      <p>I'll be a teaching fellow for the inaugural offering of this course at Harvard.</p>
+    </div>
+  </li>
+  <li>
     <div class="tl-date">Fall 2026</div>
     <div class="tl-body">
       <h3 class="tl-title">COMPSCI 2881R: AI Safety</h3>
